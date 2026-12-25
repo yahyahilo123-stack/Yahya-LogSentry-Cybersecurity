@@ -1,35 +1,78 @@
-# LogSentry – Authentication Log Parser
+# LogSentry – Python Authentication Log Analyzer
+
+**A beginner cybersecurity project for analyzing authentication logs and identifying suspicious login activity.**
 
 ## Project Overview
 
-LogSentry is a beginner-friendly Python cybersecurity project that reads and analyzes fictional authentication log files.
+LogSentry is a Python-based defensive security tool that analyzes fictional authentication logs. It identifies successful and failed login attempts, extracts usernames and IP addresses, and reports malformed log entries.
 
-The program identifies successful and failed login attempts, extracts important information, and reports malformed log entries.
+## Features
 
-## Project Objectives
+- Authentication log parsing
+- Regular expression pattern matching
+- Successful and failed login statistics
+- Malformed log detection
+- Command-line file input
+- Error handling for missing files
 
-- Read authentication log files using Python.
-- Use regular expressions (Regex) to extract log information.
-- Store parsed records in Python dictionaries.
-- Count successful and failed login attempts.
-- Detect malformed entries without crashing.
+## Technologies
 
-## Technologies Used
-
-- Python
-- Regular Expressions (Regex)
+- Python 3
+- Regular Expressions
 - Argparse
-- Anaconda Prompt
+- Git and GitHub
 
-## Project Files
+## Project Structure
 
-- logsentry.py – Python program for parsing authentication logs.
-- sample_auth.log – Fictional authentication log dataset.
-- README.md – Project documentation.
+```text
+Yahya-LogSentry-Cybersecurity/
+├── logsentry.py
+├── sample_auth.log
+├── README.md
+└── tests/
+```
 
-## How to Run
+## Installation
 
-Open Anaconda Prompt and navigate to the project folder:
+1. Install Python 3.
+2. Clone or download this repository.
+3. Open a terminal in the project folder.
 
-`bash
-cd %USERPROFILE%\Desktop\SkillMe_Week1
+## Usage
+
+Run:
+
+```bash
+python logsentry.py sample_auth.log
+```
+
+## Example Analysis
+
+The tool reports:
+
+- Total valid log entries
+- Successful login attempts
+- Failed login attempts
+- Malformed entries
+
+## Security and Privacy
+
+This project uses fictional sample data for educational purposes. It is designed for defensive log analysis and does not attempt to access real accounts or systems.
+
+## Future Improvements
+
+- Validate IP addresses and timestamps.
+- Detect repeated failed login attempts.
+- Export reports to CSV.
+- Add automated unit tests.
+- Improve error reporting.
+
+## Author
+
+Yahya Hilo
+
+GitHub: https://github.com/yahyahilo123-stack
+
+---
+
+*Educational cybersecurity portfolio project.*
