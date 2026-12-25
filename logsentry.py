@@ -2,7 +2,9 @@
 import argparse
 import re
 
-# Regular expression for the authentication log format
+print("Authentication Log Analyzer Started!")
+
+# Regular expression for authentication logs
 LOG_PATTERN = re.compile(
     r"^(?P<timestamp>\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}) "
     r"username=(?P<username>[A-Za-z0-9_.-]+) "
@@ -22,8 +24,6 @@ def parse_log_file(file_path):
             if not line:
                 malformed_count += 1
                 continue
-
-            print(f"Reading: {line}")
 
             match = LOG_PATTERN.match(line)
 
@@ -67,13 +67,13 @@ def main():
         for entry in parsed_logs
     )
 
-    print("\nLog Summary")
-    print("--------------------")
+    print("\n========== LOG SUMMARY ==========")
     print(f"Valid parsed lines: {len(parsed_logs)}")
     print(f"Successful logins: {successful}")
     print(f"Failed logins: {failed}")
     print(f"Malformed lines: {malformed_count}")
     print(f"Total lines read: {len(parsed_logs) + malformed_count}")
+    print("=================================")
 
 
 if __name__ == "__main__":
