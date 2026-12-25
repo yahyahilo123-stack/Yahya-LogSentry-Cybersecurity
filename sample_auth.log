@@ -8,8 +8,3 @@
 2026-12-24 07:56:44 username=alex ip=192.168.1.30 status=SUCCESS
 2026-12-24 08:03:57 username=nora ip=192.168.1.18 status=SUCCESS
 2026-12-24 09:10:10 username=omar ip=192.168.1.10 status=FAILED
-    print(f"Failed logins:      {failed}")
-    print(f"Malformed lines:    {malformed_count}")
-    print(f"Total lines read:   {len(parsed_logs) + malformed_count}")
-if __name__ == "__main__":
-    main()
