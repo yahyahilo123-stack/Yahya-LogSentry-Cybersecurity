@@ -1,53 +1,43 @@
 LogSentry – Authentication Log Parser
-
 Project Overview
-
-LogSentry is a beginner Python cybersecurity project that reads authentication logs and extracts important login information.
-
-This project was developed as part of my Week 1 Cybersecurity Engineering Internship at SkillMe.
-
-Objectives
-
-- Read authentication log files.
-- Extract timestamps, usernames, IP addresses, and login statuses.
-- Use Python regular expressions.
-- Identify malformed log entries.
-- Generate a login activity summary.
-
-Technologies
-
-- Python
-- Regular Expressions (re)
-- Anaconda Prompt
-- GitHub
-
+LogSentry is a beginner-friendly Python cybersecurity project that reads and analyzes fictional authentication log files.
+The program identifies successful and failed login attempts, extracts important information, and reports malformed log entries.
+Project Objectives
+Read authentication log files using Python.
+Use regular expressions (Regex) to extract log information.
+Store parsed records in Python dictionaries.
+Count successful and failed login attempts.
+Detect malformed entries without crashing.
+Technologies Used
+Python
+Regular Expressions (Regex)
+Argparse
+Anaconda Prompt
 Project Files
-
-- "logsentry.py" – Main Python script.
-- "sample_auth.log" – Generated sample authentication records.
-- "README.md" – Project documentation.
-
+logsentry.py – Python program for parsing authentication logs.
+sample_auth.log – Fictional authentication log dataset.
+README.md – Project documentation.
 How to Run
+Open Anaconda Prompt.
+Navigate to the project folder:
+cd %USERPROFILE%\Desktop\SkillMe_Week1
+Run the program:
+python logsentry.py
+To analyze another log file:
+python logsentry.py another_log_file.log
+Test Results
+The program was tested using 57 sample log entries.
 
-Make sure Python is installed.
-
-Run:
-
-"python logsentry.py"
-
-Expected Results
-
-Metric| Result
-Valid entries| 55
-Successful logins| 27
-Failed logins| 28
-Malformed entries| 2
-Total lines| 57
-
-Ethical Statement
-
-Scanning or attacking systems you do not own or have explicit permission to test is illegal. This project uses only generated sample logs and does not access real systems.
-
-Learning Outcome
-
-Through this project, I practiced Python file handling, regular expressions, data extraction, error handling, and basic security log analysis.
+Ethical and Legal Notice
+This project uses fictional sample authentication logs for educational and defensive cybersecurity practice.
+Never scan, access, or attack systems you do not own or have explicit permission to test. Always follow applicable laws and ethical cybersecurity practices.
+Learning Outcomes
+Through this project, I practiced:
+Python file handling.
+Regular expressions.
+Data extraction and dictionaries.
+Error handling.
+Command-line arguments.
+Basic authentication log analysis.
+Author
+Yahya Hilo
