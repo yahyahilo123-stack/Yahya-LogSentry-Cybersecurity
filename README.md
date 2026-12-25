@@ -17,10 +17,19 @@ LogSentry is a Python-based defensive security tool that analyzes fictional auth
 
 ## Technologies
 
-- Python 3
-- Regular Expressions
-- Argparse
-- Git and GitHub
+- Python 3 – Main programming language.
+
+- Anaconda – Python environment and package management.
+
+- Anaconda Navigator – Managing Python environments and launching development tools.
+
+- Regular Expressions (re) – Matching and extracting authentication log information.
+
+- Argparse – Handling command-line arguments.
+
+- Git – Version control.
+
+- GitHub – Hosting and managing the project repository.
 
 ## Project Structure
 
