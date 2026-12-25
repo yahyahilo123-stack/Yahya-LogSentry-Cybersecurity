@@ -84,4 +84,4 @@ GitHub: https://github.com/yahyahilo123-stack
 
 ---
 
-*Educational cybersecurity portfolio project.*
+
