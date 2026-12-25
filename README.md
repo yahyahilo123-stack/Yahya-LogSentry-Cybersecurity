@@ -1,86 +1,79 @@
-# LogSentry – Python Authentication Log Analyzer
+LogSentry – Authentication Log Parser
 
-**A beginner cybersecurity project for analyzing authentication logs and identifying suspicious login activity.**
+Project Overview
 
-## Project Overview
+LogSentry is a beginner-friendly Python cybersecurity project that analyzes fictional authentication log files.
 
-LogSentry is a Python-based defensive security tool that analyzes fictional authentication logs. It identifies successful and failed login attempts, extracts usernames and IP addresses, and reports malformed log entries.
+The program reads log entries, extracts important information, identifies successful and failed login attempts, and detects malformed entries.
 
-## Features
+Project Objectives
 
-- Authentication log parsing
-- Regular expression pattern matching
-- Successful and failed login statistics
-- Malformed log detection
-- Command-line file input
-- Error handling for missing files
+- Read authentication log files using Python.
+- Extract timestamps, usernames, IP addresses, and login statuses.
+- Use regular expressions (Regex).
+- Store parsed records in Python dictionaries.
+- Count successful and failed login attempts.
+- Detect malformed log entries without crashing.
 
-## Technologies
+Technologies Used
 
-- Python 3 – Main programming language.
+- Python
+- Regular Expressions (Regex)
+- Argparse
+- Anaconda Prompt
 
-- Anaconda – Python environment and package management.
+Project Files
 
-- Anaconda Navigator – Managing Python environments and launching development tools.
+File| Description
+README.md| Project documentation
+logsentry.py| Python log parser
+sample_auth.log| Fictional authentication log dataset
 
-- Regular Expressions (re) – Matching and extracting authentication log information.
+How to Run
 
-- Argparse – Handling command-line arguments.
+Open Anaconda Prompt and navigate to the project directory:
 
-- Git – Version control.
+cd %USERPROFILE%\Desktop\SkillMe_Week1
 
-- GitHub – Hosting and managing the project repository.
+Run the program:
 
-## Project Structure
+python logsentry.py
 
-```text
-Yahya-LogSentry-Cybersecurity/
-├── logsentry.py
-├── sample_auth.log
-├── README.md
-└── tests/
-```
+To analyze another log file:
 
-## Installation
+python logsentry.py another_log_file.log
 
-1. Install Python 3.
-2. Clone or download this repository.
-3. Open a terminal in the project folder.
+Test Results
 
-## Usage
+The local test produced the following results:
 
-Run:
+Metric| Result
+Valid parsed lines| 55
+Successful logins| 27
+Failed logins| 28
+Malformed lines| 2
+Total lines read| 57
 
-```bash
-python logsentry.py sample_auth.log
-```
+Learning Outcomes
 
-## Example Analysis
+Through this project, I practiced:
 
-The tool reports:
+- Python file handling
+- Regular expressions
+- Data extraction
+- Python dictionaries
+- Error handling
+- Command-line arguments
+- Basic authentication log analysis
 
-- Total valid log entries
-- Successful login attempts
-- Failed login attempts
-- Malformed entries
+Ethical and Legal Notice
 
-## Security and Privacy
+This project uses fictional sample authentication logs for educational and defensive cybersecurity practice.
 
-This project uses fictional sample data for educational purposes. It is designed for defensive log analysis and does not attempt to access real accounts or systems.
+Never scan, access, or attack systems without explicit permission.
 
-## Future Improvements
+Always follow applicable laws and ethical cybersecurity practices.
 
-- Validate IP addresses and timestamps.
-- Detect repeated failed login attempts.
-- Export reports to CSV.
-- Add automated unit tests.
-- Improve error reporting.
-
-## Author
+Author
 
 Yahya Hilo
-
-GitHub: https://github.com/yahyahilo123-stack
-
-
-
