@@ -60,7 +60,5 @@ def main():
     print(f"Failed logins:      {failed}")
     print(f"Malformed lines:    {malformed_count}")
     print(f"Total lines read:   {len(parsed_logs) + malformed_count}")
-
-if __name__ == "__main__":
+if name == "main":
     main()
-
